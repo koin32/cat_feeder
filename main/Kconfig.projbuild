@@ -1,0 +1,21 @@
+menu "Cat Feeder Configuration"
+
+config AP_SSID
+    string "AP SSID name"
+    default "CatFeeder-Setup"
+    help
+      WiFi SSID for the configuration access point.
+
+config MQTT_BROKER_IP
+    string "MQTT Broker IP"
+    default "192.168.1.18"
+    help
+      IP address of the MQTT broker (Home Assistant).
+
+config MQTT_BROKER_PORT
+    int "MQTT Broker Port"
+    default 1883
+    help
+      Port of the MQTT broker.
+
+endmenu
