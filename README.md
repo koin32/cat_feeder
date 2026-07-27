@@ -1,5 +1,7 @@
 # Cat Feeder
 
+![Cat Feeder](cat_feeder.png)
+
 Firmware for ESP8266 that controls a pump for dispensing cat food via MQTT.  
 Integration with Home Assistant through MQTT Discovery.
 
